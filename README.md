@@ -88,7 +88,7 @@ py -3.13 -m pip install pygame
 Ejecutar el videojuego:
 
 ```bash
-py -3.13 pong_final.py
+ py -3.13 pong_avance1.py
 ```
 
 ## Impacto tecnológico en la sociedad
